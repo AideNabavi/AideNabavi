@@ -48,11 +48,11 @@ Python Developer(Artificial Intelligence Engineer) • Web3 Security Researcher
 ---
 
 ## 📫 Contact Me
-- **Gmail:** aidenabavi@gmail.com 
+- **Gmail:** aidennabavi@gmail.com 
 - **Discord:** @aidenabavi  
 - **Telegram:** @AideNabavi  
 - **Twitter:** [twitter.com/aidenabavi](https://twitter.com/)  
-- **instagram:** [instagram.com/aidenabavi](https://instagram.com)  
+- **instagram:** [instagram.com/aidennabavi](https://instagram.com)  
 
 ---
 
