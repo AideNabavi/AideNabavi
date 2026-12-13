@@ -35,14 +35,10 @@ Python Developer(Artificial Intelligence Engineer) • Web3 Security Researcher
 ---
 ## 🤖 i'm working on👇
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Deep Learning
-- 🐍 Python
+- 🤖 Artificial Intelligence & Machine Learning & Deep Learning
+- 👾 game 
+- 📲 App
 - 💻 website
-- 👾 game development
-- 📲 App development
-- ⌨️ writing tools(bot)
-- 🔐 Smart Contract Security
 - 🌐 Web3 Researcher, Auditor & Developer
 - 💻 Web2 Researcher
 
